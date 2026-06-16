@@ -1,0 +1,6 @@
+name: gpt_sovits_tts
+display_name: GPT-SoVITS TTS
+desc: 调用本地 GPT-SoVITS 将文本合成为语音，并通过 QQ 语音消息发送。
+version: v1.0.0
+author: user
+repo: https://github.com/linglinlinglin/astrbot-GPT-SoVITS-tts
